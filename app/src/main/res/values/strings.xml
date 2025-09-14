@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EgyptAir</string>
+   <string name="address">Cairo, Egypt</string>
+    <string name="egAir_text">EgyptAir is the national airline of the Arab Republic of Egypt. Founded in 1932, it is one of the world’s oldest airlines still in operation. The company’s main hub is Cairo International Airport, and it operates domestic and international flights to over 75 destinations across Africa, Asia, Europe, and North America.
+EgyptAir is known for its modern fleet and diverse services, continuously aiming to improve its flights and offer passengers a safe and comfortable travel experience.</string>
+    <string name="website"><u>egyptair.com</u></string>
+</resources>
